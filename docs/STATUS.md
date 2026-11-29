@@ -288,6 +288,11 @@ Results so far (28 Nov 2026, UAT, `exec_tester` from branch `test/2026-11-27-uat
   books of `CL-USD`, `GOLD-USD`, `EUR-USD` and `US100-USD` were empty. The tester sent no
   order. Steps 3 to 7 wait for a session with a two-sided book (`AAPL-USD` pre-market opens
   Monday 04:00, venue time).
+- Sunday 29 Nov 2026, 22:15 UTC, after the 17:00 New York open: the UAT books of the symbols
+  in an `open` session (`GOLD-USD`, `SILVER-USD`, `EUR-USD`, `GBP-USD`) were empty, and
+  `underlier_price` of `GOLD-USD` had not moved since Saturday. No step ran. The only
+  two-sided UAT book was `SKHYNIX-KRW`, still in its `weekend` session. UAT seems to have no
+  market maker outside some sessions; this is not confirmed.
 
 1. `GET /user/positions`: proves the HMAC headers. A 401 here means the signature is wrong.
 2. Connect the trade socket: proves the auth message and shows the real login answer.

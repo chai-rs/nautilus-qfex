@@ -1,4 +1,4 @@
-WAITING: UAT steps 3 to 7 wait for a two-sided book; scheduled tasks run them on 2026-11-29T22:15Z (GOLD-USD, Sunday open) and 2026-11-30T14:45Z (AAPL-USD regular session). Step 7 needs the person to drop the network
+WAITING: UAT steps 3 to 7 wait for a two-sided book; the Sunday GOLD-USD run found every open book empty (2026-11-29T22:15Z). The Monday task runs at 2026-11-30T14:45Z (AAPL-USD). Step 7 needs the person to drop the network
 STOPPED: waiting
 
 ## Runs
@@ -33,3 +33,4 @@ One line each time a run ended, newest last. The reason is one of `done` `waitin
 - 2026-11-28T12:35Z · waiting · steps 3 to 7 need a two-sided UAT book; the weekend session has none
 - 2026-11-28T12:36Z · user · person said ok to push and a draft PR (#21 opened) and asked for a scheduled run of steps 3 to 7
 - 2026-11-28T12:55Z · user · person asked to check BTC, then chose both runs ("ทั้ง 2"): Sunday GOLD-USD and Monday AAPL-USD
+- 2026-11-29T22:15Z · waiting · scheduled GOLD-USD run: every UAT book in an open session was empty, no step ran
