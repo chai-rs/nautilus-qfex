@@ -293,6 +293,11 @@ Results so far (28 Nov 2026, UAT, `exec_tester` from branch `test/2026-11-27-uat
   `underlier_price` of `GOLD-USD` had not moved since Saturday. No step ran. The only
   two-sided UAT book was `SKHYNIX-KRW`, still in its `weekend` session. UAT seems to have no
   market maker outside some sessions; this is not confirmed.
+- Monday 30 Nov 2026, 14:45 UTC (09:45 New York, regular session of `AAPL-USD`): the UAT book
+  of `AAPL-USD` had one bid (345, size 0.01) and no ask, while its `underlier_price` moved.
+  No step ran. Of all active UAT symbols, only `SKHYNIX-KRW` had a two-sided book, with the
+  same two orders as on Saturday. UAT has no market maker in the regular session either.
+  Steps 3 to 7 with `ExecTester` need a two-sided book that someone puts there.
 
 1. `GET /user/positions`: proves the HMAC headers. A 401 here means the signature is wrong.
 2. Connect the trade socket: proves the auth message and shows the real login answer.
